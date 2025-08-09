@@ -1,0 +1,20 @@
+#deb https://repo.huaweicloud.com/debian/ bullseye main non-free contrib
+#deb-src https://repo.huaweicloud.com/debian/ bullseye main non-free contrib
+#deb https://repo.huaweicloud.com/debian-security/ bullseye-security main
+#deb-src https://repo.huaweicloud.com/debian-security/ bullseye-security main
+#deb https://repo.huaweicloud.com/debian/ bullseye-updates main non-free contrib
+#deb-src https://repo.huaweicloud.com/debian/ bullseye-updates main non-free contrib
+#deb https://repo.huaweicloud.com/debian/ bullseye-backports main non-free contrib
+#deb-src https://repo.huaweicloud.com/debian/ bullseye-backports main non-free contrib
+
+
+
+# 阿里云Debian源（推荐）
+deb http://mirrors.aliyun.com/debian/ bullseye main contrib non-free
+deb http://mirrors.aliyun.com/debian-security bullseye-security main
+deb http://mirrors.aliyun.com/debian/ bullseye-updates main contrib non-free
+
+# 或腾讯云Debian源
+deb http://mirrors.tencentyun.com/debian/ bullseye main contrib non-free
+deb http://mirrors.tencentyun.com/debian-security bullseye-security main
+deb http://mirrors.tencentyun.com/debian/ bullseye-updates main contrib non-free

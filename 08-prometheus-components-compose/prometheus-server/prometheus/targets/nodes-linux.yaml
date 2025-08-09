@@ -1,0 +1,4 @@
+- targets:
+  - 10.0.0.11:9100
+  labels:
+    app: node-exporter
